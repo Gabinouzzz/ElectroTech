@@ -19,14 +19,28 @@ Les supports de cours servent à former le skill (niveau Bac Pro MELEC / BTS Él
 
 ## Structure
 ```
-electrotechnique-fr/
-├── SKILL.md              instructions du skill
-├── references/           normes, dimensionnement, régimes de neutre, schémas
-└── exemples/             exercices résolus
-    ├── 01-plaque-moteur-FLSD280.md
-    ├── 02-cuve-traitement-chimique.md
-    └── 03-deux-moteurs-cascade/   schéma 2 folios (SVG/PNG) + générateur Python
+.claude-plugin/marketplace.json      catalogue de plugins (Claude Code)
+plugins/electrotechnique-fr/
+├── .claude-plugin/plugin.json
+└── skills/electrotechnique-fr/
+    ├── SKILL.md              instructions du skill
+    ├── references/       normes, dimensionnement, régimes de neutre, mise en service, schémas
+    └── exemples/         exercices résolus (plaque moteur, cuve, 2 moteurs en cascade, analyse TP2)
 ```
 
 ## Installation
-Copier le dossier `electrotechnique-fr/` dans `~/.claude/skills/` (tous les projets) ou dans `.claude/skills/` d'un projet.
+
+### Claude Code (plugin)
+Dans Claude Code, taper :
+```
+/plugin marketplace add Gabinouzzz/ElectroTech
+/plugin install electrotechnique-fr@electrotech
+```
+Puis redémarrer Claude Code. Le skill se déclenche tout seul sur les questions d'électrotechnique.
+
+### Application Claude (claude.ai, desktop, mobile)
+Paramètres → Capacités (ou « Personnaliser » → Skills) → importer le fichier `electrotechnique-fr.zip`.
+Pour le fabriquer : zipper le dossier `plugins/electrotechnique-fr/skills/electrotechnique-fr/` (le zip doit contenir le dossier avec `SKILL.md` dedans).
+
+### Manuelle
+Copier `plugins/electrotechnique-fr/skills/electrotechnique-fr/` dans `~/.claude/skills/`.

@@ -1,0 +1,16 @@
+{
+  "name": "electrotech",
+  "owner": { "name": "Gabinouzzz" },
+  "metadata": {
+    "description": "Skills Claude pour l'électrotechnique en France (normes FR > EU > CEI)."
+  },
+  "plugins": [
+    {
+      "name": "electrotechnique-fr",
+      "source": "./plugins/electrotechnique-fr",
+      "description": "Expert électrotechnique et distribution BT en France : NF C 15-100, dimensionnement, régimes de neutre, schémas, moteurs, mise en service.",
+      "version": "1.1.0",
+      "category": "education"
+    }
+  ]
+}
