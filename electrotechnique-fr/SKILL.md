@@ -48,7 +48,7 @@ Pour toute question, lire d'abord le fichier de référence concerné :
 | Coquilles et erreurs connues du cours (à lire avant de citer un chiffre) | `cours/ERRATA.md` |
 | Normes FR → EU → monde, articles, valeurs réglementaires (à consulter en premier) | `references/normes.md` |
 | Dimensionnement d'un circuit / d'une installation | `references/dimensionnement.md` |
-| Lire, réaliser ou corriger un schéma | `references/schemas.md` |
+| Lire, réaliser ou corriger un schéma | `references/schemas.md` + **`references/conventions-schema.md`** (style à appliquer) |
 | Régimes de neutre et protection des personnes | `references/regimes-neutre.md` |
 | Exercices résolus (plaque moteur ; étude complète cuve de traitement : calculs, unifilaire, commande, liste de matériel) | `exemples/` |
 
@@ -76,6 +76,7 @@ Suivre strictement les 5 étapes de `cours/01-mise-en-service.md`, dans l'ordre,
 Toujours : lire la plaque (Pu = puissance **utile**), choisir le couplage avec la règle du cours (petite tension moteur = tension simple → Y ; = tension composée → Δ ; sinon impossible), puis calculer Pabs, η, g, C, Q avec les formules du cours. Choisir ensuite l'appareillage du départ moteur avec les critères de `cours/06` (contacteur AC3, ou AC4 pour une inversion du sens de marche, des à-coups ou un freinage ; disjoncteur moteur réglé sur In du couplage utilisé ; pouvoir de coupure ≥ Icc).
 
 ### Réaliser un schéma
+**Toujours suivre `references/conventions-schema.md`** : dossier complet (page de garde, liste des folios, puissance, commande, borniers), fils numérotés, borniers XP (puissance) et XC (porte/pupitre), bornes PE numérotées, renvois et références croisées au format folio-colonne (`4-8`), +24 V en haut et 0 V en bas. Avant de dessiner, **demander les données manquantes** (neutre distribué ou non, puissances, Icc, SLT) au lieu de les supposer.
 Modèle à suivre : `exemples/03-deux-moteurs-cascade/` (générateur SVG réutilisable : `generer_schema.py`). Un folio par circuit (puissance, commande), cadre à colonnes numérotées, cartouche, **renvois folio.colonne** (ex. `13-14 ▸ 2.3`) sous chaque bobine et à côté de chaque appareil.
 Produire un schéma lisible en texte (ASCII) ou en SVG, avec repérage des conducteurs (L1/L2/L3, N, PE), calibres, sections et nomenclature. Respecter les règles du cours :
 - schéma dessiné au repos, élément mobile de gauche à droite ou de bas en haut ;
