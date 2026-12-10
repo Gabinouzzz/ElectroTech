@@ -1,0 +1,6 @@
+# Fiches et documents de cours : privés, non versionnés
+electrotechnique-fr/cours/
+**/sources/
+*.pdf
+*.docx
+__pycache__/
