@@ -11,7 +11,7 @@
 
 | Texte | Domaine |
 |---|---|
-| NF C 15-100 | Installations électriques BT (dernière édition à confirmer) |
+| NF C 15-100 (série 2024) | Installations électriques BT. Publiée en août 2024, découpée en parties (ex. 4-41 chocs électriques, 5-52 canalisations, 6 vérifications, 7-722 IRVE, 8-1 efficacité énergétique, 10 logement). **Obligatoire depuis le 1/09/2025** (l'édition 2002 + amendements reste applicable aux chantiers antérieurs). |
 | EN 60204-1 (IEC 60204-1) | Équipement électrique des machines (couleurs, commande, AU) — cours 01 |
 | UTE C 15-105 | Guide pratique : sections, chutes de tension, Icc |
 | NF C 14-100 | Branchements BT raccordés au réseau public de distribution |
@@ -33,3 +33,18 @@
 | HTA | 1 kV < U ≤ 50 kV | 1,5 kV < U ≤ 75 kV |
 | HTB | U > 50 kV | U > 75 kV |
 Correspondance avec le cours 07 : transport en **HTB** (400, 225, 150, 90, 63 kV) ; distribution en **HTA** (20 kV en général) ; **BT 400/230 V**.
+
+## NF C 15-100 : 2024 — logement (partie 10), points vérifiés
+Légende : ✅ sources concordantes ; ⚠️ divergentes ou source unique.
+- Éclairage : 8 points max par circuit, 1,5 mm² / 16 A ; au moins 2 circuits d'éclairage (sauf studio). ✅
+- Prises : 8 socles max en 1,5 mm² / 16 A, 12 socles max en 2,5 mm² / 20 A. ✅
+- Au moins 3 circuits spécialisés + cuisson. ✅
+- Cuisine : au moins 6 socles dont 4 au-dessus du plan de travail (3 si cuisine ≤ 4 m²). ✅
+- DDR 30 mA : au moins 2, dont au moins 1 de type A, 8 circuits max par DDR. ✅ Le nombre minimal selon la surface (2/3/4) vient de l'édition 2015. ⚠️
+- Parafoudre : règles du logement globalement inchangées. Il dépend du mode d'alimentation, de la densité de foudroiement (Ng, tableau 44B), d'une ligne aérienne ou de conditions AQ2. Il est obligatoire sur le réseau de communication si un parafoudre est installé sur l'alimentation. ⚠️
+- Voir les valeurs détaillées dans `dimensionnement.md` et `mise-en-service-appareillage.md`.
+
+## Fiabilité des sources Internet (constat de recherche, décembre 2026)
+- Beaucoup de sites (blogs, comparateurs, revendeurs) recopient des valeurs anciennes ou fausses. Erreurs fréquentes : isolement « 1 MΩ » pour le 230/400 V, ou nombre de DDR présenté comme obligatoire selon la surface. Un autre exemple : « IE3 obligatoire depuis 2023 », alors qu'il l'est depuis le 1/07/2021.
+- Priorité : texte de la norme (AFNOR), sites officiels (Commission européenne, Légifrance, CRE, RTE, EDF), guides de fabricants (Schneider, Legrand, Hager, ABB), puis organismes (CAPEB, Promotelec, Consuel). Les forums et blogs ne servent qu'à repérer une piste.
+- Toujours indiquer à l'utilisateur quand une valeur n'est pas vérifiée dans le texte normatif.

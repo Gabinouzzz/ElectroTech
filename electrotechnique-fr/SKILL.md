@@ -49,7 +49,8 @@ Pour toute question, lire d'abord le fichier de référence concerné :
 | Normes FR → EU → monde, articles, valeurs réglementaires (à consulter en premier) | `references/normes.md` |
 | Dimensionnement d'un circuit / d'une installation | `references/dimensionnement.md` |
 | Lire, réaliser ou corriger un schéma | `references/schemas.md` + **`references/conventions-schema.md`** (style à appliquer) |
-| Régimes de neutre et protection des personnes | `references/regimes-neutre.md` |
+| Régimes de neutre et protection des personnes (TT/TN/IT, tableau 41A, Lmax) | `references/regimes-neutre.md` |
+| Valeurs de contrôle et d'appareillage : isolement, DDR, courbes, classes de déclenchement, catégories AC, EN 60204-1 (couleurs, catégories d'arrêt), habilitations NF C 18-510, classes IE | `references/mise-en-service-appareillage.md` |
 | Exercices résolus (plaque moteur ; étude complète cuve de traitement : calculs, unifilaire, commande, liste de matériel) | `exemples/` |
 
 ### Dimensionner (démarche obligatoire, dans l'ordre)
@@ -70,7 +71,9 @@ Présenter chaque étape avec la formule, l'application numérique et l'unité.
 4. Fournir le schéma corrigé.
 
 ### Mettre en service / contrôler
-Suivre strictement les 5 étapes de `cours/01-mise-en-service.md`, dans l'ordre, en indiquant pour chacune HORS / SOUS TENSION, l'appareil, le réglage, la procédure et la valeur attendue. Rendre le résultat au format du rapport `cours/05-fiche-mise-en-service-platine.md`.
+Suivre strictement les 5 étapes de `cours/01-mise-en-service.md`, dans l'ordre, en indiquant pour chacune HORS / SOUS TENSION, l'appareil, le réglage, la procédure et la valeur attendue. Rendre le résultat au format du rapport `cours/05-fiche-mise-en-service-platine.md`. Les valeurs attendues (isolement, temps DDR, terre) sont dans `references/mise-en-service-appareillage.md`.
+
+Dans les fichiers `references/`, les marques ✅ / ⚠️ / ❓ indiquent la fiabilité de chaque valeur. Signaler à l'utilisateur toute valeur ⚠️ ou ❓ utilisée dans une réponse.
 
 ### Moteur asynchrone
 Toujours : lire la plaque (Pu = puissance **utile**), choisir le couplage avec la règle du cours (petite tension moteur = tension simple → Y ; = tension composée → Δ ; sinon impossible), puis calculer Pabs, η, g, C, Q avec les formules du cours. Choisir ensuite l'appareillage du départ moteur avec les critères de `cours/06` (contacteur AC3, ou AC4 pour une inversion du sens de marche, des à-coups ou un freinage ; disjoncteur moteur réglé sur In du couplage utilisé ; pouvoir de coupure ≥ Icc).
